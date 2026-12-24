@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test test/*.test.mjs",
     "cf:build": "opennextjs-cloudflare build",
-    "release": "opennextjs-cloudflare deploy -- --name z11-cf-nextjs-test --message ${WORKERS_CI_COMMIT_SHA:?}"
+    "release": "wrangler deploy --name z11-cf-nextjs-test --message ${WORKERS_CI_COMMIT_SHA:?}"
   },
   "dependencies": {
     "next": "16.4.5",
