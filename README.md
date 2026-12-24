@@ -9,3 +9,5 @@ npm ci
 npm test
 npm run dev
 ```
+
+This site is linked to a staging workspace, so its releases can be followed there.
