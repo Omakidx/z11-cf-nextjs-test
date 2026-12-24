@@ -1,0 +1,26 @@
+{
+  "name": "z11-cf-nextjs-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tiny Next.js site on Cloudflare, used to test monitoring.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "cf:build": "opennextjs-cloudflare build",
+    "release": "opennextjs-cloudflare deploy -- --name z11-cf-nextjs-test --message ${WORKERS_CI_COMMIT_SHA:?}"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.12",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "typescript": "^5.7.2",
+    "wrangler": "4.177.0"
+  }
+}
